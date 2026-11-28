@@ -1,0 +1,7 @@
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B0F14</item>
+        <item name="android:colorAccent">#29B6F6</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+    </style>
+</resources>
